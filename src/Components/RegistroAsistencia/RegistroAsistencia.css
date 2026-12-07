@@ -1,0 +1,19 @@
+#registroAsistencia{
+    width: 80%;
+    padding: 15px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: #a6a5a5;
+}
+
+#registroAsistencia form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#registroAsistencia input,
+#registroAsistencia button{
+    padding: 8px;
+}

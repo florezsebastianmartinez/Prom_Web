@@ -1,12 +1,17 @@
-import React from 'react'
+import { useState } from 'react'
 import "./App.css"
-import FormStudents from './Components/FormStudents/FormStudents.jsx'
+import SelectorMonitoria from './Components/SelectorMonitoria/SelectorMonitoria.jsx'
+import RegistroAsistencia from './Components/RegistroAsistencia/RegistroAsistencia.jsx'
 
 const App = () => {
+
+  const [materiaSeleccionada, setMateriaSeleccionada] = useState(null)
+
   return (
     <div id='app'>
-      <h1>EJERCICIO EN CLASE</h1>
-      <FormStudents />
+      <h1>REGISTRO DE ASISTENCIA A MONITORÍAS</h1>
+      <SelectorMonitoria onSeleccionar={setMateriaSeleccionada} />
+      <RegistroAsistencia materia={materiaSeleccionada} />
     </div>
   )
 }
